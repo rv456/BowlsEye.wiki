@@ -27,6 +27,4 @@ As explained the the [Ultrasound](https://github.com/rv456/BowlsEye/wiki/Ultraso
 The stepper motor used in the BowlsEye system is a 4 wire bipolar type.  That is, it features internal coils, which must be activated in different combinations to turn the motor a single step.  See below for a good illustration of the inner workings of a stepper motor ([source](https://commons.wikimedia.org/wiki/File:StepperMotor.gif)).  
 <a title="By Wapcaplet; Teravolt. The original uploader was Teravolt at English Wikipedia [GFDL (http://www.gnu.org/copyleft/fdl.html)], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:StepperMotor.gif"><img width="256" alt="StepperMotor" src="https://upload.wikimedia.org/wikipedia/commons/6/67/StepperMotor.gif"/></a>
  
-
-
-This is where we will detail the operation of the code for the Raspberry Pi.
+The [StepperMotor_t](link to source) was designed to handle the communication between the Pi and [L298](https://github.com/rv456/BowlsEye/blob/master/Resources/Motor/L298_H_Bridge.pdf) H bridge motor driver, which in turn enables the coils within the stepper motor.
