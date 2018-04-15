@@ -4,7 +4,7 @@ The GUI for the BowlsEye system has been designed using Python. In order to run 
 
 ## Operation
 
-1. From terminal run 'main.py'
+1. From terminal run `python3 main.py`
 2. Establish a Bluetooth link with the Raspberry Pi using the 'connect' button
 3. Ensure the scanning parameters are set as required
 4. Press 'Start Scan' and the BowlsEye should begin to move!
