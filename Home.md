@@ -6,7 +6,7 @@ Welcome to the BowlsEye wiki! This wiki aims to provide technical information co
 ## System Overview
 -----------------------------
 
-![Alternative text](Resources/Misc/blockDiagram.png)
+![Alternative text](https://github.com/rv456/BowlsEye/blob/master/Resources/Misc/blockDiagram.png)
 
 The BowlsEye system determines the distance from the face of an ultrasonic transducer to an object using a time of flight calculation for multiple points within 360o of rotation. The transducer is excited using an 8-cycle 40kHz square wave generated directly from the Raspberry Pi GPIO. The echo signal is then recorded at a user-defined sampling rate (500k-1MHz) via SPI communication protocol with an (INSERT ADC MODEL HERE). These communication signals are generated using the pigpio C library available here (http://abyz.me.uk/rpi/pigpio/). EXPLAIN THRESHOLDING. Once the distance to an object has been determined the motor increments a user-defined step and the measurement is repeated.
 
