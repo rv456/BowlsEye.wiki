@@ -10,7 +10,7 @@ The BowlsEye system uses ultrasonic waves in order to determine what is the clos
 -----------------------
 ![Alternative Text](https://github.com/rv456/BowlsEye/blob/master/Results/F0002TEK.JPG)
 
-An 8-cycle 40kHz square was used to excite the trans
+Both receiving and transmitting transducers have a centre frequency of 40 kHz so an 8-cycle 40kHz square wave is used for an excitation signal. This ensures the maximum transducer response. An 8-cycle pulse was chosen as a compromise between a short pulse which will reduce interference effects and longer pulse with higher energy to minimise attenuation over distance. 
 
 SAY WHY ITS IMPORTANT THAT EXCITATION SIGNAL ISNT TOO LONG!
 
