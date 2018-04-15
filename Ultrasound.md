@@ -12,6 +12,8 @@ The BowlsEye system uses ultrasonic waves in order to determine what is the clos
 
 An 8-cycle 40kHz square was used to excite the trans
 
+SAY WHY ITS IMPORTANT THAT EXCITATION SIGNAL ISNT TOO LONG!
+
 
 ## Reflected signal
 -----------------------
