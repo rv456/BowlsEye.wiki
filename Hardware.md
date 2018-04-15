@@ -1,4 +1,4 @@
-The hardware portion of the BowlsEye system features three PCBs - one main board, or shield, that plugs into the Raspberry Pi, and two smaller boards which connect to the transducers and attach to the motor.
+The hardware portion of the BowlsEye system features three PCBs - one main board, or shield, that plugs into the Raspberry Pi, and two smaller boards which connect to the transducers and attach to the motor - a housing for the Raspberry Pi and a stand for the motor sub-system align over the Jack.
 
 # PCB Design
 ----------------------
