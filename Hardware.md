@@ -7,9 +7,9 @@ The PCB designs for the system were done using the open source schematic capture
 
 The layouts of the two PCB versions are shown below.
 
-![Alternative Text](https://github.com/rv456/BowlsEye/blob/master/KiCad/Shield/Proto1/Fabrication/PDFs/bowlsEyeBoards.pdf)
+[https://github.com/rv456/BowlsEye/blob/master/KiCad/Shield/Proto1/Fabrication/PDFs/bowlsEyeBoards.pdf]
 
-![Alternative Text](https://github.com/rv456/BowlsEye/blob/master/KiCad/Shield/Proto2/Fabrication/PDFs/Proto2-brd.pdf)
+[https://github.com/rv456/BowlsEye/blob/master/KiCad/Shield/Proto2/Fabrication/PDFs/Proto2-brd.pdf]
 
 # Power Requirements
 ---------------------------
