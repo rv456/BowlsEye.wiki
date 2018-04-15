@@ -24,7 +24,7 @@ As explained the the [Ultrasound](https://github.com/rv456/BowlsEye/wiki/Ultraso
 # Stepper Motor
 --------------------
 
-The stepper motor used in the BowlsEye system is a 4 wire bipolar type.  That is, it features internal coils, which must be activated in different combinations to turn the motor a single step.  [[File:StepperMotor.gif|StepperMotor]] gives a good illustration of the inner workings of a stepper motor ([source](https://commons.wikimedia.org/wiki/File:StepperMotor.gif)).  
+The stepper motor used in the BowlsEye system is a 4 wire bipolar type.  That is, it features internal coils, which must be activated in different combinations to turn the motor a single step. [[File:StepperMotor.gif|thumb|StepperMotor]] gives a good illustration of the inner workings of a stepper motor ([source](https://commons.wikimedia.org/wiki/File:StepperMotor.gif)).  
 
 
 This is where we will detail the operation of the code for the Raspberry Pi.
