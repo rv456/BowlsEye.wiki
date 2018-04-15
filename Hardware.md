@@ -3,7 +3,7 @@ The hardware portion of the BowlsEye system features three PCBs - one main board
 # PCB Design
 ----------------------
 
-The PCB designs for the system were done using the open source schematic capture and PCB design software [KiCad](http://kicad-pcb.org/), which is developed by Cern.  The repository features two PCB designs, however only Proto1 has been fully tested, with the results of these tests resulting in the improved design implemented in Proto2.       
+The PCB designs for the system were done using the open source schematic capture and PCB design software [KiCad](http://kicad-pcb.org/), which is developed by Cern.  The repository features two [PCB designs](https://github.com/rv456/BowlsEye/tree/master/KiCad/Shield), however only Proto1 has been fully tested, with the results of these tests resulting in the improved design implemented in Proto2.  The design folders also contain a bill of materials, which was made with the use of [Kifields](https://xesscorp.github.io/KiField/docs/_build/singlehtml/index.html).
 
 # Power Requirements
 ---------------------------
