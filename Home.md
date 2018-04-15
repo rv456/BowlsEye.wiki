@@ -14,7 +14,7 @@ The distance-to-object measurement and associated angle is transmitted for displ
 
 An overview of the software is illustrated in the block diagram below.
 
-![Alternative text](Resources/Misc/softwareDiagram.png)   
+![Alternative text](https://github.com/rv456/BowlsEye/blob/master/Resources/Misc/softwareDiagram.png)   
 
 PCB/CAD
 ---------------
