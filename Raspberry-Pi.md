@@ -1,0 +1,1 @@
+This is where we will detail the operation of the code for the Raspberry Pi.
