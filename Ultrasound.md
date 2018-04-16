@@ -7,9 +7,11 @@ The BowlsEye system uses ultrasonic waves in order to determine what is the clos
 An 8-cycle wave is used to excite the transducer which provides sufficient energy in the received signal whilst minimizing the effects of coupling and interference between transmission and reception. This is generated through use of the pigpio custom waveform functionality. 
 
 
-Excitation signal
+## Excitation signal
+
 ![Alternative Text](https://github.com/rv456/BowlsEye/blob/master/Results/F0002TEK.JPG)
 
 
-Reflected signal
+## Reflected signal
+
 ![Alternative Text](https://github.com/rv456/BowlsEye/blob/master/Results/F0001TEK.JPG)
