@@ -19,10 +19,9 @@ To avoid any issues when powering the Raspberry Pi and motor driving modules, a 
 # Housing
 ----------------------------
 
-
 ## Jack Stand
 
-HERE IS A PICTUR
+CAD files are included in the GIT for construction of a mount for the motor/transducer setup. This is designed to fit exactly over the jack, ensuring that even when the bowl is within touching distance the sensor will be able to perform effective imaging. This is formatted for use with AutoCad Fusion3D software, which is cloud-based and free-to-use. You may create an account and find more information [here](https://www.autodesk.com/products/fusion-360/overview). The structure of the stand consists of one base platform in which to house the motor and four legs with pegs for connection.
 
 ## RPi Housing
 ---------------------------
