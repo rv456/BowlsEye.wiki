@@ -14,9 +14,11 @@ The GUI for the BowlsEye system has been designed using Python. In order to run 
 8. If required scan data may be written to disc by pressing 'Save'
 9. To perform another scan press 'Start Scan'
 
+![Alternative Text](https://github.com/rv456/BowlsEye/blob/master/Resources/Misc/gui_screenshot.png)
+
 ## Structure
 
-The GUI program consists of a set of PyQt objects with customised methods. When run the graphic display is initialised, which will show the widgets for Bluetooth connection, user input and data display. 'Device Search' will intialise a thread to scan the area for Bluetooth devices which will then be passed to a QComboBox object. 
+The GUI program consists of a set of PyQt objects with customised methods. Code for handling of communication with the pi is contained in [comm.py](https://github.com/rv456/BowlsEye/blob/master/Code/gui/comm.py) whilst code for display of received data is stored in [rx_display.py](https://github.com/rv456/BowlsEye/blob/master/Code/gui/rx_display.py). When first run the graphic display is initialised, which will show the widgets for Bluetooth connection, user input and data display. 'Device Search' will intialise a thread to scan the area for Bluetooth devices which will then be passed to a QComboBox object. 
 
 'Connect' will start a thread creating a Bluetooth client to begin sending data to the Raspberry Pi at the selected Bluetooth address, which will close after successful completion. This thread will automatically attempt to connect for a maximum of 10 times before ending the thread with an unsuccessful connection. Successful connection will initiate a thread which creates a Bluetooth client and begins listening for received distance data.
 
