@@ -17,6 +17,6 @@ An overview of the software is illustrated in the block diagram below.
 ![Alternative text](https://github.com/rv456/BowlsEye/blob/master/Resources/Misc/softwareDiagram.png)   
 
 
-This repository features two versions of the PCB designed to implement the hardware required in the BowlsEye system.  These files can be found in the [KiCad](https://github.com/rv456/BowlsEye/tree/master/KiCad) folder.  KiCad is an open source schematic capture and PCB design tool developed by Cern, so well worth checking out!  Although two designs are included, only Proto1 has been tested, with Proto2 containing the improvements we found were needed.    
+This repository features two versions of the PCB designed to implement the hardware required in the BowlsEye system.  These files can be found in the [KiCad](https://github.com/rv456/BowlsEye/tree/master/KiCad) folder.  KiCad is an open source schematic capture and PCB design tool, so well worth checking out!  Although two designs are included, only Proto1 has been tested, with Proto2 containing the improvements we found were needed.    
 
-CAD files for the BowlsEye base design can be found [here](https://github.com/rv456/BowlsEye/tree/master/CAD).  These files will allow you to build the base by hand or with a 3D printer!
+CAD files for the BowlsEye base design can be found [here](https://github.com/rv456/BowlsEye/tree/master/CAD).  These files will allow you to build the base at home!
