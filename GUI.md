@@ -1,4 +1,4 @@
-#Overview 
+# Overview 
 
 The GUI for the BowlsEye system has been designed using Python. In order to run the program you must also have the PyQt and Time libraries installed. 
 
@@ -13,4 +13,6 @@ The GUI for the BowlsEye system has been designed using Python. In order to run 
 7. Once the scan is complete clicking on a point on the display will show the measure distance and angle in the dialog boxes below
 8. If required scan data may be written to disc by pressing 'Save'
 9. To perform another scan press 'Start Scan'
+
+## Structure
  
